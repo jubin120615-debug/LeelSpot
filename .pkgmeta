@@ -1,0 +1,14 @@
+package-as: LeelSpot
+
+ignore:
+  - README.md
+  - CHANGELOG.md
+  - tools
+  - "*.bak"
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+optional-dependencies:
+  - questie
